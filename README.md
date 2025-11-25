@@ -22,7 +22,7 @@ openai
 
 1. Clone the repository:
    ```bash
-   https://github.com/SURESHBEEKHANI/Financial-Analyst-AI-Multi-Agent-System.git
+https://github.com/FahadAwanAI/AI-Financial-Analyst-Multi-Agent-System.git
    cd financial-ai-analyst
    ```
 
@@ -80,3 +80,6 @@ Contributions are welcome! Please open an issue or submit a pull request.
 ## License
 
 This project is licensed under the MIT License.
+
+Contact Now: 
+https://www.upwork.com/freelancers/~01407d28da3bf7ce50?mp_source=share
