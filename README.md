@@ -22,7 +22,7 @@ openai
 
 1. Clone the repository:
    ```bash
-https://github.com/FahadAwanAI/AI-Financial-Analyst-Multi-Agent-System.git
+   https://github.com/FahadAwanAI/AI-Financial-Analyst-Multi-Agent-System.git
    cd financial-ai-analyst
    ```
 
